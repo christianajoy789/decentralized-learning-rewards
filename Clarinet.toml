@@ -1,12 +1,17 @@
 [project]
 name = "decentralized-learning-rewards"
-description = ""
-authors = []
+description = "Decentralized platform for learning rewards with NFT credentials and P2P tutoring"
+authors = ["christianajoy789@gmail.com"]
 telemetry = true
 cache_dir = "./.cache"
 
-# [contracts.counter]
-# path = "contracts/counter.clar"
+[contracts.skill-credential-nft]
+path = "contracts/skill-credential-nft.clar"
+depends_on = []
+
+[contracts.peer-tutoring-marketplace]
+path = "contracts/peer-tutoring-marketplace.clar"
+depends_on = []
 
 [repl.analysis]
 passes = ["check_checker"]
